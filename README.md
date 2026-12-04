@@ -301,6 +301,7 @@ Any contribution is welcome!
 * [HDRView](https://github.com/wkjarosz/hdrview) - A research-oriented image viewer with an emphasis on examining and comparing high-dynamic range (HDR) images.
 * [ImageViewer](https://github.com/kopaka1822/ImageViewer) - HDR, PFM, DDS, KTX, EXR, PNG, JPG, BMP image viewer and tonemapper.
 * [PlumberManager](https://github.com/hasielhassan/PlumberManager) - A helper tool to design CG pipeline interactive diagrams and data flow documentation.
+* [ThumbGen](https://github.com/mogurt/ThumbGen) - Fast standalone C++ CLI thumbnail generator for OpenEXR and standard images, with OpenImageIO, OpenColorIO (ACES), Cryptomatte, Deep EXR, and Z-depth previews.
 * [Upscayl](https://upscayl.org/) - Open-source AI image upscaler for Linux, macOS and Windows.
 
 ### Low-code platforms
