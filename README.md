@@ -495,6 +495,7 @@ Any contribution is welcome!
 
 ## Content validation
 
+* [Kit OpenEXR Window Check](https://kit.chcbz.net/tools/openexr-display-data-window-check/) - Compares displayWindow and dataWindow in a local EXR header to report missing edges and overscan in pixels.
 * [USD Scene Audit](https://github.com/Ahmed-Hindy/usd-scene-audit) - Command-line OpenUSD scene checks for geometry, naming, hierarchy, materials, and authored asset references.
 * [Pyblish](http://pyblish.com/) - A Python framework that brings test-driven development to visual effects and
  triple-A game creation.
