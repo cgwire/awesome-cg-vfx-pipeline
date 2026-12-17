@@ -143,6 +143,7 @@ Any contribution is welcome!
 * [Protongraph](https://github.com/protongraph/protongraph) - A node-based software for procedural 3D content creation.
 * [SculptForge](https://github.com/islandmed/SculptForge) - Digital sculpting with SubTools, subdivision levels, sculpt layers, dynamic topology, quad retopology and normal/displacement map baking. Exports OBJ, FBX, GLB and USD, with GoZ and a Blender bridge.
 * [Mint Asset Browser for Blender](https://github.com/mintdotgg/mint-blender-addon) - GPL-3.0 Blender add-on to browse and import ~5,470 free CC0 1.0 GLB 3D models, asset packs, and Gaussian splat worlds directly into Blender scenes.
+* [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) - Open-source browser-based 2D/3D architectural floor plan CAD studio with live Three.js preview and AutoCAD DXF, OBJ, and watertight STL export.
 
 ### 3D realtime engines
 
