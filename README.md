@@ -608,6 +608,7 @@ Not really efficient, you can find more links on the sys admin awesome list ; [o
 
 * [cgwiki](http://www.tokeru.com/cgwiki/)
 * [Beginning Python For Maya](https://zurbrigg.teachable.com/p/python-3-for-maya-vol-1)
+* [BlenderAPI 3D & Render Glossary](https://blenderapi.com/render-glossary/) - Free reference on rendering, shading, color and 3D file formats, with browser calculators for depth of field and sensor size, color temperature and normal maps.
 * [Blue Sky Studios Tech Blog](https://medium.com/blue-sky-tech-blog)
 * [Digital Video Introduction](https://github.com/leandromoreira/digital_video_introduction)
 * [Example of Python scripts for 3D Studio Max, Maya and Blender](https://github.com/p4vv37/3D_Software_and_Python/)
