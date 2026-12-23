@@ -451,6 +451,7 @@ Any contribution is welcome!
 * [Tsunami](https://sourceforge.net/projects/tsunami-udp/) - High-speed file transfer protocol using UDP and TCP for high-speed long-distance networks.
 * [UDT](https://udt.sourceforge.io/) - Reliable UDP based application level data transport protocol for distributed data intensive applications over wide area high-speed networks.
 * [WDT](https://github.com/facebookarchive/wdt) -  Warp speed Data Transfer (WDT) is an embeddedable library (and command line tool) aiming to transfer data between 2 systems as fast as possible over multiple TCP paths..
+* [BitMatch](https://github.com/BitmatchApp/Bitmatch) - Copies camera originals and VFX plates to multiple drives on macOS, verifies each copy with SHA-256 and can write ASC MHL inventories.
 
 ## Job schedulers
 
