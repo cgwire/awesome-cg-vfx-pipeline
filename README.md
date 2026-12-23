@@ -288,6 +288,7 @@ Any contribution is welcome!
 * [Houdini Denoise Utils](https://github.com/Ahmed-Hindy/h_denoise_utils) - GUI and CLI denoising utility built around Intel Open Image Denoise and NVIDIA OptiX.
 * [OD CopyPasteExternal](https://github.com/heimlich1024/OD_CopyPasteExternal) - Tool to easily copy/paste a geometry across 3D application like Blender <> 3DS Max <> Maya <> ... <> and more.
 * [Prisma](https://github.com/patriciogonzalezvivo/prisma) - Computational photography pipeline tool that performs multiple inferences (masks, depth, motionvectors) from any image or video.
+* [Seele Art Unreal](https://github.com/SeeleAI/Seele-art-unreal) - Unreal Engine 5 editor plugin for importing models and textures from Seele Web into a local project on Windows.
 * [UE4 Env. project](https://github.com/UE4-OceanProject/Environment-Project) - An Environment Simulation project for Unreal Engine 4.
 * [Universal Scene Converter](https://github.com/Ahmed-Hindy/universal-scene-converter) - CLI and desktop tool for converting 3D assets between OpenUSD, FBX, OBJ, STL, and glTF.
 * [USD Optimize App](https://github.com/Ahmed-Hindy/usd-optimize-app) - CLI and GUI wrapper for OpenUSD scene optimization workflows.
