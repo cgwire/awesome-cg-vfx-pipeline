@@ -251,6 +251,7 @@ Any contribution is welcome!
 * [LosslessCut](https://mifi.no/losslesscut/) - The Swiss Army Knife of Lossless Video/Audio Editing.
 * [Mago Studio](https://github.com/MagoStudio/MagoStudio) - Open-source desktop video editor that transforms existing footage and generates new shots with AI models running locally on your own GPU through ComfyUI.
 * [MediaPipe](https://mediapipe.dev/) - Cross-platform, customizable ML solutions for live and streaming media.
+* [floki](https://github.com/byvfx/floki) - Open-source cross-platform EXR sequence viewer in Rust with OpenColorIO color management, A/B wipes, and frame diffing.
 * [mrViewer2](https://github.com/ggarra13/mrv2) - The Professional Flipbook, Video and Audio Player.
 * [Natron](https://natron.fr) - Open Source Compositing Software For VFX and Motion Graphics.
 * [Nitro](https://github.com/BugelNiels/nitro) Powerful and flexible node editor that facilitates building complex combinations of various image processing techniques.
