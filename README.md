@@ -98,6 +98,7 @@ Any contribution is welcome!
 * [Storyboarder](https://wonderunit.com/storyboarder/) - Storyboard editor.
 * [Synfig](https://www.synfig.org/) - 2D animation software.
 * [Tahoma2D](https://tahoma2d.org//) - 2D and Stop Motion Animation Software. [Source on GitHub](https://github.com/tahoma2d/tahoma2d).
+* [Ztoryc](https://github.com/matitanimata/ztoryc) - Storyboard and animatic tool built into a 2D animation application (fork of Tahoma2D), with Kitsu sync. Free and open source (BSD 3-Clause), for Windows, macOS and Linux.
 
 
 ### 3D
