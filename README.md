@@ -72,6 +72,7 @@ Any contribution is welcome!
 * [BeeRef](https://github.com/rbreu/beeref) - A simple Reference Image Viewer.
 * [Cascade Image Editor](https://github.com/ttddee/Cascade) - A node-based image editor with GPU-acceleration.
 * [Friction](https://github.com/friction2d/friction) - Friction is a powerful and versatile motion graphics application that allows you to create vector and raster animations for web and video.
+* [Fuwa](https://github.com/yuxino/Fuwa) - Keeps a cropped, live view of another window above your drawing canvas on macOS 14 or later.
 * [Gimel Studio](https://github.com/GimelStudio/GimelStudio) - Cross-platform, non-destructive, node based 2D image graphics editor.
 * [Imogen](https://github.com/CedricGuillemet/Imogen) - GPU Texture generator using dear imgui for UI.
 * [Inkscape](https://inkscape.org/) - Professional quality vector graphics software.
