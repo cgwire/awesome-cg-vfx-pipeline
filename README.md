@@ -249,6 +249,7 @@ Any contribution is welcome!
 * [Gyroflow](https://github.com/gyroflow/gyroflow/) - Video stabilization using gyroscope data.
 * [GStreamer](https://gstreamer.freedesktop.org/) - Pipeline-based multimedia framework that links together a wide variety of media processing systems to complete complex workflows.
 * [HandBrake](https://handbrake.fr/) - A tool for converting video from nearly any format to a selection of modern, widely supported codecs.
+* [HyperFrames](https://github.com/heygen-com/hyperframes) - Open-source AI video editor and framework that renders HTML, CSS, JavaScript and media to deterministic MP4 video, from a CLI or from AI coding agents such as Claude Code and Codex. Apache 2.0.
 * [Jitsi](https://github.com/jitsi) - Secure, Simple, and Scalable Video Conferences that you use as a standalone app or embed in your web application.
 * [Kdenlive](https://www.kdenlive.org) - Video editing software based on the MLT Framework, KDE and Qt.
 * [Lumit](https://github.com/luminalmvm/Lumit) - A native motion-graphics and compositing editor.
