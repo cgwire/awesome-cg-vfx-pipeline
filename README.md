@@ -141,6 +141,8 @@ Any contribution is welcome!
 * [CozyClay](https://cozyclay.org) - Open-source browser-based 3D staging and previz studio. Block a scene, pose characters, author camera moves and cuts on a timeline, and preview generated motion. Handles like the Unity Editor.
 * [Hesiod](https://github.com/ottolink-dev/Hesiod) - A desktop application for node-based procedural terrain generation.
 * [Jahshaka](https://www.jahshaka.com/) - 3D virtual reality authoring, publishing and playback platform. [Source on GitHub](https://github.com/jahshaka/Studio).
+* [OpenEmber](https://github.com/opencodepers/openember) - Real-time smoke and fire simulator with a node graph and a GPU solver. Desktop on Windows, macOS and Linux, plus a browser viewport.
+* [Terrane](https://github.com/opencodepers/terrane) - Terrain studio for procedural generation, erosion and large heightmap export, with a browser build.
 * [Protongraph](https://github.com/protongraph/protongraph) - A node-based software for procedural 3D content creation.
 * [SculptForge](https://github.com/islandmed/SculptForge) - Digital sculpting with SubTools, subdivision levels, sculpt layers, dynamic topology, quad retopology and normal/displacement map baking. Exports OBJ, FBX, GLB and USD, with GoZ and a Blender bridge.
 * [Mint Asset Browser for Blender](https://github.com/mintdotgg/mint-blender-addon) - GPL-3.0 Blender add-on to browse and import ~5,470 free CC0 1.0 GLB 3D models, asset packs, and Gaussian splat worlds directly into Blender scenes.
