@@ -271,6 +271,7 @@ Any contribution is welcome!
 * [Shutterencoder](https://www.shutterencoder.com/) is one of the best video converter software, it handles images and audio too!
 * [Pitivi](https://www.pitivi.org/) - Beautiful and powerful video editor based on GStreamer Editing Services.
 * [qctools](http://bavc.github.io/qctools/) - A free and open-source software tool that helps users analyze and understand their digitized video files through the use of audiovisual analytics and filtering.
+* [ShotCache](https://github.com/42potatohead/shotcache) - Local incremental build system for code-driven animation and media pipelines, with independently cached Blender frames, narration, command outputs, and final FFmpeg assembly.
 * [Shotcut](https://www.shotcutapp.com/) - A free, open-source, cross-platform video editor.
 * [tlRender](https://github.com/darbyjohnston/tlRender) - timeline render, is an early stage project for rendering editorial timelines.
 * [UltraGrid](https://github.com/CESNET/UltraGrid) - UltraGrid low-latency audio and video network transmission system.
