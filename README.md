@@ -227,6 +227,7 @@ Any contribution is welcome!
 - [OpenScanTools](https://openscantools.com/) - A collection of open-source tools for photogrammetry, depth-sensing, and 3D reconstruction workflows. Nice rendering options for xray style.
 - [Brush](https://github.com/ArthurBrussee/brush) - is a 3D reconstruction engine using Gaussian splatting.
 - [LichtFeld-Studio](https://lichtfeld.io/) - Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.
+- [MOV.3D](https://github.com/davisoare55/mov-to-3d) - Open-source (GPL-3.0) local 3D camera matchmove, object/body/hand/face tracking, and 4D Gaussian Splatting from a single video for macOS (Apple silicon) and Windows 11, exporting to Blender, After Effects, and DaVinci Resolve Fusion.
 
 ### Photography
 
